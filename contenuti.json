@@ -1,0 +1,63 @@
+{
+  "nome": "Sara Ragonesi",
+  "ruolo": "Informatore Medico Scientifico",
+  "azienda": "Linea Shedir di Shedir Pharma",
+  "presentazione": "Porto a medici e farmacisti l'informazione scientifica sui prodotti della Linea Shedir: composizione, posologia, avvertenze e per quale paziente proporli.",
+  "telefono": "+39 391 451 9762",
+  "email": "ragonesi.sara@gmail.com",
+  "chiSono": "[Testo di Sara: due o tre righe su di sé. Da quanto lavora nell'informazione scientifica, con quali specialisti, come preferisce organizzare le visite.]",
+  "zona": "[Zona di attività: province o città seguite.]",
+  "servizioTitolo": "Informazione scientifica per medici e farmacisti",
+  "servizio": [
+    {
+      "titolo": "Aggiornamento clinico",
+      "testo": "Novità di prodotto e documentazione scientifica dell'azienda, in sintesi."
+    },
+    {
+      "titolo": "Proposta mirata",
+      "testo": "Per ogni area di malattia, il prodotto adatto e il paziente a cui proporlo."
+    },
+    {
+      "titolo": "Supporto tecnico",
+      "testo": "Composizioni, posologie, interazioni e avvertenze sempre a portata di mano."
+    },
+    {
+      "titolo": "Ordini e scontistica",
+      "testo": "Per le farmacie: ordini e condizioni commerciali."
+    }
+  ],
+  "linee": [
+    {
+      "nome": "Cardiometabolica",
+      "prodotti": "Cardiolipid, Cardiomega, Cardioplaxx, Miraferrum Cardio"
+    },
+    {
+      "nome": "Respiratoria",
+      "prodotti": "ShedirFLU 600, Immudek SH, Goladek"
+    },
+    {
+      "nome": "Gastrointestinale",
+      "prodotti": "Melaflor, Melafibre, Siliglut"
+    },
+    {
+      "nome": "Ginecologica",
+      "prodotti": "Cistexx"
+    },
+    {
+      "nome": "Pediatrica",
+      "prodotti": "Linea Joy: Immudek SH Joy, Goladek Junior, Colben, Miravit H, Neuroson"
+    }
+  ],
+  "motto": "Ricerca brevettata al servizio della salute",
+  "numeri": [
+    {
+      "numero": "80+",
+      "etichetta": "brevetti"
+    },
+    {
+      "numero": "17",
+      "etichetta": "aree terapeutiche"
+    }
+  ],
+  "notaContatti": "Per medici e farmacisti."
+}

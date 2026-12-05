@@ -1,0 +1,747 @@
+{
+ "linee": {
+  "cardio": {
+   "n": "Cardiometabolica",
+   "c": "#B3263E"
+  },
+  "resp": {
+   "n": "Respiratoria",
+   "c": "#2A66A3"
+  },
+  "gastro": {
+   "n": "Gastrointestinale",
+   "c": "#2F7D62"
+  },
+  "gineco": {
+   "n": "Ginecologica",
+   "c": "#8A3F86"
+  },
+  "joy": {
+   "n": "Pediatrica (Joy)",
+   "c": "#C2611A"
+  },
+  "neuro": {
+   "n": "Neurologica",
+   "c": "#4B55B0"
+  },
+  "altro": {
+   "n": "Altri prodotti",
+   "c": "#5B6B82"
+  }
+ },
+ "prodotti": {
+  "p02": {
+   "n": "Cardiolipid 10 Green",
+   "f": "30 compresse",
+   "l": "cardio",
+   "pos": "1–2 compresse la sera durante il pasto",
+   "comp": [
+    "Berberis aristata 600 mg",
+    "Aglio 600 mg",
+    "Policosanoli",
+    "Resveratrolo",
+    "Cromo",
+    "Vitamina B6"
+   ],
+   "att": [
+    "Anticoagulanti e antiaggreganti (warfarin, NOAC): rischio di sanguinamento",
+    "Berberina: inibisce CYP3A4, CYP2D6 e P-gp (es. digossina, ciclosporina)",
+    "Effetto additivo con antipertensivi, statine e antidiabetici",
+    "Sospendere 2 settimane prima di interventi programmati"
+   ]
+  },
+  "p08": {
+   "n": "Cistexx",
+   "f": "14 bustine o 14 capsule",
+   "l": "gineco",
+   "pos": "Prevenzione: 1 al giorno per 3 mesi. Fase acuta: 2 al giorno per 7 giorni. Lontano dai pasti",
+   "comp": [
+    "Cranberry (PAC)",
+    "Uva ursina 200 mg",
+    "Lichene islandico",
+    "F.A.G.®",
+    "Acido ialuronico 40 mg",
+    "Ortosifon",
+    "L. acidophilus tindalizzato",
+    "Resveratrolo"
+   ],
+   "att": [
+    "Controindicato in gravidanza e allattamento (Uva ursina)",
+    "Anticoagulanti orali: Cranberry e Resveratrolo possono potenziarne l'effetto",
+    "Diuretici: l'Ortosifon somma il suo effetto",
+    "Sconsigliato in insufficienza renale o cardiaca grave; non sotto i 12 anni",
+    "Contiene pesce e soia"
+   ]
+  },
+  "p10": {
+   "n": "Colben",
+   "f": "gocce 30 ml",
+   "l": "joy",
+   "pos": "20 gocce 3 volte al giorno, tal quali o diluite",
+   "comp": [
+    "Camomilla",
+    "Finocchio",
+    "Rosolaccio",
+    "Oli essenziali di finocchio e anice",
+    "Bacillus coagulans",
+    "Vitamine B"
+   ],
+   "att": [
+    "Con immunosoppressori o anticoagulanti: valutazione medica",
+    "Non usare in caso di allergia agli ingredienti"
+   ]
+  },
+  "p16": {
+   "n": "Goladek Junior",
+   "f": "spray 25 ml, gusto fragola",
+   "l": "joy",
+   "pos": "2 erogazioni 4 volte al giorno, direttamente in bocca",
+   "comp": [
+    "Propoli",
+    "Miele millefiori",
+    "Altea",
+    "Sambuco",
+    "Beta-glucani",
+    "Lattoferrina",
+    "Resveratrolo"
+   ],
+   "att": [
+    "Per bambini sopra i 3 anni",
+    "Distanziare di 1–2 ore da sciroppi, antibiotici e antipiretici",
+    "Allergia a propoli, miele, Malvacee o Caprifoliacee",
+    "Cautela con immunosoppressori, anticoagulanti, disturbi della coagulazione e autoimmuni",
+    "Contiene latte e soia"
+   ]
+  },
+  "p17": {
+   "n": "Goladek Spray",
+   "f": "spray 25 ml",
+   "l": "resp",
+   "pos": "4 erogazioni 4 volte al giorno, direttamente in bocca",
+   "comp": [
+    "Propoli",
+    "Miele millefiori",
+    "Echinacea",
+    "Malva",
+    "Beta-glucani",
+    "Acido ialuronico",
+    "Lattoferrina",
+    "Resveratrolo"
+   ],
+   "att": [
+    "Echinacea e beta-glucani possono contrastare cortisonici ad alto dosaggio e antirigetto",
+    "Cautela con anticoagulanti e cardioaspirina",
+    "Allergie a prodotti dell'alveare o alle Asteraceae",
+    "Sconsigliato in malattie autoimmuni attive, gravidanza e allattamento",
+    "Adulti e ragazzi sopra i 12 anni"
+   ]
+  },
+  "p18": {
+   "n": "Immudek Crono",
+   "f": "14 bustine",
+   "l": "altro",
+   "pos": "1 bustina al giorno",
+   "comp": [
+    "Arginina alfa-chetoglutarato",
+    "L-Leucina",
+    "L-Glutamina",
+    "Magnesio",
+    "Ginseng",
+    "Eleuterococco",
+    "Vitamina C",
+    "L-Carnitina",
+    "Coenzima Q10",
+    "Ferro",
+    "Zinco",
+    "Lattoferrina"
+   ],
+   "att": [
+    "Allergeni: latte, soia",
+    "Contiene Ginseng ed Eleuterococco"
+   ]
+  },
+  "p20": {
+   "n": "Immudek SH Joy",
+   "f": "flacone 200 ml, banana o fragola",
+   "l": "joy",
+   "pos": "Prevenzione, 20 giorni al mese per 6 mesi: 5 ml sotto i 3 anni, 7,5 ml sopra. Fase acuta, 7 giorni: 10 ml sotto i 3 anni, 15 ml sopra",
+   "comp": [
+    "Astragalo 200 mg",
+    "Sambuco 200 mg",
+    "L-Arginina",
+    "Arabinogalattano",
+    "Resveratrolo",
+    "Zinco",
+    "Vitamina D 20 µg"
+   ],
+   "att": [
+    "Immunosoppressori: possibile interferenza dell'Astragalo",
+    "Zinco: distanziare fluorochinoloni e tetracicline di almeno 3 ore",
+    "Evitare nelle malattie autoimmuni",
+    "Contiene soia e solfiti"
+   ]
+  },
+  "p21": {
+   "n": "Immudek SH Flacone",
+   "f": "flacone 200 ml",
+   "l": "resp",
+   "pos": "Prevenzione: 10 ml al giorno, 15 giorni al mese per 6 mesi. Fase acuta: 20 ml al giorno per 7 giorni",
+   "comp": [
+    "Echinacea",
+    "Astragalo",
+    "Uncaria",
+    "L-Arginina",
+    "Resveratrolo",
+    "Lattoferrina",
+    "Zinco",
+    "Vitamina D",
+    "Vitamine B"
+   ],
+   "att": [
+    "Immunosoppressori: interferenza di Echinacea, Astragalo e Uncaria",
+    "Anticoagulanti e antiaggreganti: rischio di sanguinamento",
+    "L-Arginina: può potenziare gli ipotensivi",
+    "Evitare nelle malattie autoimmuni; sconsigliato in gravidanza e allattamento"
+   ]
+  },
+  "p22": {
+   "n": "Immudek SH Forte",
+   "f": "15 capsule o 16 bustine orosolubili",
+   "l": "resp",
+   "pos": "Prevenzione: 1 al giorno, 15 giorni al mese per 6 mesi. Fase acuta: 2 al giorno per 7 giorni",
+   "comp": [
+    "Vitamina C",
+    "Echinacea 200 mg",
+    "Beta-glucani",
+    "Resveratrolo 80 mg",
+    "Lattoferrina 50 mg",
+    "Zinco",
+    "Vitamina D 50 µg"
+   ],
+   "att": [
+    "Immunosoppressori e corticosteroidi: possibile interferenza",
+    "Anticoagulanti e antiaggreganti: rischio di sanguinamento",
+    "Zinco: distanziare fluorochinoloni e tetracicline di almeno 3 ore",
+    "Evitare nelle malattie autoimmuni; sconsigliato in gravidanza e allattamento",
+    "Contiene latte (anche lattosio) e soia"
+   ]
+  },
+  "p27": {
+   "n": "Melaflor",
+   "f": "30 capsule o 10 flaconcini",
+   "l": "gastro",
+   "pos": "2 capsule o 2 flaconcini al giorno, preferibilmente lontano dai pasti",
+   "comp": [
+    "Probiotici",
+    "FOS",
+    "F.A.G.®",
+    "Ferro FOSFOSOMA®",
+    "Vitamine B"
+   ],
+   "att": [
+    "Antibiotici: distanziare di 2–3 ore (tetracicline, fluorochinoloni)",
+    "Levotiroxina: distanziare di almeno 4 ore",
+    "PPI e antiacidi riducono l'assorbimento del ferro",
+    "Cautela in emocromatosi; immunodepressi o con catetere venoso centrale: sentire il medico"
+   ]
+  },
+  "p33": {
+   "n": "Miraferrum Cardio",
+   "f": "30 capsule",
+   "l": "cardio",
+   "pos": "1 capsula mezz'ora prima dei pasti; 2 capsule se Hb < 10 g/dl",
+   "comp": [
+    "Ferro FOSFOSOMA® 30 mg",
+    "Coenzima Q10 50 mg",
+    "Acido folico",
+    "Vitamine B6, B12 e C"
+   ],
+   "att": [
+    "Anticoagulanti orali: monitoraggio dell'INR",
+    "Levotiroxina: distanziare di almeno 4 ore",
+    "Chinoloni e tetracicline: distanziare di 2–3 ore",
+    "PPI e antiacidi riducono l'assorbimento del ferro"
+   ]
+  },
+  "p34": {
+   "n": "Miramag Memory",
+   "f": "40 compresse o 10 flaconcini",
+   "l": "neuro",
+   "pos": "2 compresse al giorno oppure 1 flaconcino, per 4 settimane",
+   "comp": [
+    "L-Glutammina",
+    "Salvia",
+    "Magnesio",
+    "Eleuterococco",
+    "Bacopa",
+    "Fosfatidilserina",
+    "Citicolina",
+    "Vitamine B6 e B12"
+   ],
+   "att": []
+  },
+  "p43": {
+   "n": "Miravit H",
+   "f": "gocce 15 ml, biscotto o fragola",
+   "l": "joy",
+   "pos": "0,5 ml al giorno nei lattanti",
+   "comp": [
+    "Ferro FOSFOSOMA®",
+    "Vitamina D 400 UI",
+    "Vitamine A ed E",
+    "Vitamine del gruppo B",
+    "Acido folico"
+   ],
+   "att": [
+    "Integrazione da concordare con il pediatra",
+    "Ferro: distanziare tetracicline e fluorochinoloni (2–3 ore) e levotiroxina (4 ore)",
+    "Madre vegana: valutare l'apporto di B12 nel lattante",
+    "Contiene soia"
+   ]
+  },
+  "p45": {
+   "n": "Neurobrain Shedir",
+   "f": "10 flaconcini da 10 ml",
+   "l": "neuro",
+   "pos": "1 flaconcino al giorno",
+   "comp": [
+    "Ginkgo biloba",
+    "Acetil L-Carnitina 200 mg",
+    "Fosfatidilserina",
+    "Salvia miltiorrhiza",
+    "Citicolina",
+    "Vitamine A, B2, B5, B6, B12",
+    "Selenio"
+   ],
+   "att": [
+    "Anticoagulanti o antiaggreganti piastrinici: valutazione medica (Ginkgo)",
+    "Gravidanza e allattamento: uso sconsigliato",
+    "Non adatto ai bambini",
+    "Contiene soia; con zuccheri ed edulcorante"
+   ]
+  },
+  "p47": {
+   "n": "Neuroson",
+   "f": "gocce 30 ml",
+   "l": "joy",
+   "pos": "20 gocce da 1 a 3 anni; 30 gocce da 4 a 6 anni",
+   "comp": [
+    "Valeriana",
+    "Passiflora",
+    "Melissa",
+    "Vitamina B6",
+    "Tiamina"
+   ],
+   "att": [
+    "Sotto i 3 anni: concordare con il pediatra",
+    "Con sedativi, ansiolitici o antiepilettici: sentire il medico",
+    "Terapia con ormoni tiroidei: sentire il medico (melissa)"
+   ]
+  },
+  "p53": {
+   "n": "ShedirFLU 600 Edebronc",
+   "f": "20 bustine",
+   "l": "resp",
+   "pos": "Trattamento: 2 bustine al giorno. Prevenzione: 1 bustina",
+   "comp": [
+    "N-Acetilcisteina 600 mg",
+    "Bromelina 600 mg",
+    "Vitamina C 500 mg",
+    "F.A.G.®",
+    "Resveratrolo",
+    "Ippocastano (escina)"
+   ],
+   "att": [
+    "Nitroderivati: la NAC può potenziare la vasodilatazione (ipotensione, cefalea)",
+    "Anticoagulanti e antiaggreganti: rischio di sanguinamento",
+    "Valutare la sospensione prima di interventi chirurgici"
+   ]
+  },
+  "p54": {
+   "n": "ShedirFLU 600 NAXX",
+   "f": "20 bustine",
+   "l": "resp",
+   "pos": "1 bustina al giorno per 3 mesi, in trattamento o in prevenzione",
+   "comp": [
+    "N-Acetilcisteina 600 mg",
+    "Vitamina C 500 mg",
+    "Adhatoda 300 mg",
+    "Andrographis 50 mg",
+    "Piantaggine 50 mg",
+    "Lattoferrina 30 mg",
+    "Pelargonium 20 mg"
+   ],
+   "att": [
+    "Antibiotici orali: distanziare di almeno 2 ore",
+    "Anticoagulanti e antiaggreganti: possibile aumento del rischio di sanguinamento",
+    "Nitroderivati: possibile ipotensione e cefalea",
+    "Non associare a sedativi della tosse",
+    "Asma bronchiale: usare con cautela",
+    "Contiene lattoferrina (latte); non sotto i 3 anni"
+   ]
+  },
+  "p56": {
+   "n": "ShedirFLU 600 Orange",
+   "f": "20 bustine",
+   "l": "resp",
+   "pos": "Fase acuta: 2 bustine al giorno. Mantenimento: 1 bustina. Lontano dai pasti",
+   "comp": [
+    "N-Acetilcisteina 600 mg",
+    "Vitamina C 500 mg",
+    "Eucalipto 50 mg",
+    "Acido ialuronico 20 mg",
+    "Edera 5 mg",
+    "Vitamina D 5 µg"
+   ],
+   "att": [
+    "Antibiotici orali: distanziare di almeno 2 ore",
+    "Sedativi della tosse: possibile accumulo di secrezioni",
+    "Nitrati: possibile ipotensione e cefalea",
+    "Cautela in asma, broncospasmo e ulcera in fase attiva",
+    "Con stomaco sensibile preferire la versione Lemon senza Edera"
+   ]
+  }
+ },
+ "medici": [
+  {
+   "id": "mmg",
+   "nome": "Medico di base",
+   "aree": [
+    {
+     "g": "Gola e prime vie respiratorie",
+     "n": "Faringite, laringite, tonsillite",
+     "s": "Infiammazione, infezione, irritazione, dolore",
+     "v": [
+      {
+       "p": "p17",
+       "come": "4 erogazioni, 4 volte al giorno"
+      },
+      {
+       "p": "p16",
+       "come": "2 erogazioni, 4 volte al giorno"
+      }
+     ]
+    },
+    {
+     "g": "Difese immunitarie",
+     "n": "Infezioni respiratorie e bronchiti ricorrenti",
+     "s": "Calo delle difese",
+     "v": [
+      {
+       "p": "p22",
+       "come": "1 al giorno, 15 giorni al mese, per 6 mesi"
+      },
+      {
+       "p": "p21"
+      }
+     ]
+    },
+    {
+     "n": "Influenza e raffreddore",
+     "s": "Febbre, brividi, dolori articolari, naso chiuso, mal di gola",
+     "v": [
+      {
+       "p": "p22",
+       "come": "2 al giorno per 7 giorni"
+      }
+     ]
+    },
+    {
+     "n": "Astenia e post-influenza",
+     "s": "Stanchezza, spossatezza, calo dell'attenzione",
+     "v": [
+      {
+       "p": "p18",
+       "come": "1 bustina al giorno"
+      },
+      {
+       "p": "p21"
+      }
+     ]
+    },
+    {
+     "g": "Cervello e sistema nervoso",
+     "n": "Difficoltà di concentrazione",
+     "s": "Stanchezza mentale, calo di attenzione",
+     "v": [
+      {
+       "p": "p45",
+       "come": "1 flaconcino al giorno, per 3 mesi"
+      },
+      {
+       "p": "p34"
+      }
+     ]
+    },
+    {
+     "n": "Vertigine e acufene",
+     "s": "Vertigini periferiche, sbandamenti, fischi e ronzii",
+     "v": [
+      {
+       "p": "p45",
+       "come": "1 flaconcino al giorno, per 1–3 mesi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pneumo",
+   "nome": "Pneumologo",
+   "aree": [
+    {
+     "n": "BPCO e bronchite cronica",
+     "s": "Anche esacerbazioni BPCO",
+     "v": [
+      {
+       "p": "p54",
+       "perche": "Bronchite cronica e BPCO; tosse produttiva nelle esacerbazioni."
+      },
+      {
+       "p": "p53",
+       "perche": "BPCO tra le indicazioni, con componente infiammatoria ed edemigena."
+      },
+      {
+       "p": "p56",
+       "perche": "Bronchite cronica tra le indicazioni."
+      }
+     ]
+    },
+    {
+     "n": "Tosse produttiva e bronchite acuta",
+     "s": "Infezioni delle vie respiratorie",
+     "v": [
+      {
+       "p": "p54",
+       "perche": "Tosse produttiva da infezioni delle vie respiratorie: NAC e Adhatoda per il muco; Pelargonium, Andrographis e Lattoferrina."
+      },
+      {
+       "p": "p56",
+       "perche": "Bronchite acuta e tosse grassa nelle affezioni delle basse vie: NAC ed Edera fluidificano, Vitamine C e D sostengono le difese."
+      }
+     ]
+    },
+    {
+     "n": "Processi edemigeni delle basse vie",
+     "s": "Polmoniti, distress, bronchiectasie",
+     "v": [
+      {
+       "p": "p53",
+       "perche": "Processi infiammatori ed edemigeni delle basse vie. Bromelina ed escina contrastano l'edema."
+      }
+     ]
+    },
+    {
+     "n": "Infezioni respiratorie ricorrenti",
+     "s": "Prevenzione, calo delle difese",
+     "v": [
+      {
+       "p": "p22",
+       "perche": "Prevenzione di infezioni respiratorie e bronchiti ricorrenti e del calo delle difese.",
+       "come": "1 al giorno, 15 giorni al mese per 6 mesi"
+      },
+      {
+       "p": "p21",
+       "perche": "Bronchiti e infezioni respiratorie ricorrenti; convalescenza e sostegno energetico (Astragalo, Uncaria, vitamine B)."
+      }
+     ]
+    },
+    {
+     "n": "Influenza e raffreddamento",
+     "s": "Fase acuta",
+     "v": [
+      {
+       "p": "p22",
+       "come": "2 al giorno per 7 giorni"
+      },
+      {
+       "p": "p21",
+       "come": "2 misurini al giorno per 7 giorni"
+      }
+     ]
+    },
+    {
+     "n": "Alte vie respiratorie e gola",
+     "s": "Mal di gola, irritazione, secchezza",
+     "v": [
+      {
+       "p": "p56",
+       "perche": "Affezioni delle alte vie: Eucalipto balsamico e lenitivo, Acido ialuronico idrata le mucose."
+      },
+      {
+       "p": "p17",
+       "perche": "Mal di gola, irritazione e secchezza della mucosa orofaringea."
+      }
+     ]
+    },
+    {
+     "n": "Supporto alla terapia antibiotica",
+     "s": "Flora intestinale durante e dopo",
+     "v": [
+      {
+       "p": "p27",
+       "perche": "Durante e dopo la terapia antibiotica: favorisce il recupero della flora intestinale."
+      }
+     ]
+    }
+   ],
+   "ricorda": {
+    "t": "Interazioni frequenti in pneumologia",
+    "v": [
+     "Prodotti con NAC (ShedirFLU NAXX, Edebronc, Orange): distanziare gli antibiotici orali di almeno 2 ore e non associare sedativi della tosse.",
+     "Prodotti con NAC: cautela nell'asma bronchiale.",
+     "Immudek SH e Goladek: Echinacea e beta-glucani possono interferire con corticosteroidi ad alto dosaggio e immunosoppressori.",
+     "Melaflor: distanziare gli antibiotici di 2–3 ore."
+    ]
+   }
+  },
+  {
+   "id": "pedia",
+   "nome": "Pediatra",
+   "aree": [
+    {
+     "n": "Gola e prime vie respiratorie",
+     "s": "Faringite, laringite, tonsillite",
+     "v": [
+      {
+       "p": "p16",
+       "perche": "Bambini sopra i 3 anni con irritazione e dolore alla gola, tosse e secchezza; difese nei cambi di stagione."
+      },
+      {
+       "p": "p20",
+       "perche": "Mal di gola tra le indicazioni in prevenzione."
+      }
+     ]
+    },
+    {
+     "n": "Infezioni respiratorie ricorrenti",
+     "s": "Otiti, riniti, sinusiti, bronchiti",
+     "v": [
+      {
+       "p": "p20",
+       "perche": "Prevenzione nei bambini con infezioni ricorrenti.",
+       "come": "20 giorni al mese per 6 mesi: 5 ml sotto i 3 anni, 7,5 ml sopra"
+      }
+     ]
+    },
+    {
+     "n": "Influenza e raffreddamento",
+     "s": "Fase acuta",
+     "v": [
+      {
+       "p": "p20",
+       "come": "Per 7 giorni: 10 ml sotto i 3 anni, 15 ml sopra"
+      }
+     ]
+    },
+    {
+     "n": "Tosse produttiva e bronchite",
+     "s": "Ragazzi e adolescenti",
+     "v": [
+      {
+       "p": "p54",
+       "perche": "Ragazzi con tosse produttiva da infezioni delle vie respiratorie. Non sotto i 3 anni."
+      },
+      {
+       "p": "p56",
+       "perche": "Adolescenti con bronchite acuta, tosse grassa, affezioni delle alte e basse vie."
+      }
+     ]
+    },
+    {
+     "n": "Coliche e disturbi intestinali",
+     "s": "Meteorismo, aerofagia, colite gassosa",
+     "v": [
+      {
+       "p": "p10",
+       "perche": "Lattanti e bambini con meteorismo, aerofagia, dismotilità, colite gassosa."
+      }
+     ]
+    },
+    {
+     "n": "Crescita: vitamine e ferro",
+     "s": "Lattanti",
+     "v": [
+      {
+       "p": "p43",
+       "perche": "Lattanti con ridotto apporto o aumentato fabbisogno di vitamine e ferro durante la crescita."
+      }
+     ]
+    },
+    {
+     "n": "Sonno e irrequietezza",
+     "s": "Anche fastidio da dentizione",
+     "v": [
+      {
+       "p": "p47",
+       "perche": "Bambini con irrequietezza, difficoltà nel dormire, fastidio legato alla dentizione."
+      }
+     ]
+    }
+   ],
+   "ricorda": {
+    "t": "Età e avvertenze pediatriche",
+    "v": [
+     "Goladek Junior: dai 3 anni. ShedirFLU 600 NAXX: non sotto i 3 anni.",
+     "Neuroson e Miravit H: sotto i 3 anni e nei lattanti l'uso va concordato con il pediatra.",
+     "Immudek SH Joy: dose diversa sotto e sopra i 3 anni.",
+     "Goladek Junior: distanziare di 1–2 ore da sciroppi, antibiotici e antipiretici."
+    ]
+   }
+  },
+  {
+   "id": "gine",
+   "nome": "Ginecologo",
+   "aree": [
+    {
+     "n": "Infezioni delle vie urinarie",
+     "s": "Cistiti: recidive e fase acuta",
+     "v": [
+      {
+       "p": "p08",
+       "perche": "Prevenzione delle recidive; fase acuta ai primi sintomi, con bruciore e frequenza. In sinergia con gli antibiotici."
+      }
+     ]
+    },
+    {
+     "n": "Carenza di ferro",
+     "s": "Cicli abbondanti, stanchezza, astenia",
+     "v": [
+      {
+       "p": "p33",
+       "perche": "Carenza di ferro o aumentato fabbisogno, per esempio donne in età fertile con cicli abbondanti. Ferro FOSFOSOMA® ben tollerato a livello gastrico."
+      }
+     ]
+    },
+    {
+     "n": "Menopausa e profilo lipidico",
+     "s": "Colesterolo, trigliceridi",
+     "v": [
+      {
+       "p": "p02",
+       "perche": "Donna in menopausa con colesterolo e/o trigliceridi elevati; senza monacolina."
+      }
+     ]
+    },
+    {
+     "n": "Flora intestinale e antibiotici",
+     "s": "Durante e dopo la terapia",
+     "v": [
+      {
+       "p": "p27",
+       "perche": "Durante e dopo la terapia antibiotica: favorisce il recupero della flora intestinale."
+      }
+     ]
+    }
+   ],
+   "ricorda": {
+    "t": "Gravidanza e allattamento",
+    "v": [
+     "Cistexx: controindicato in gravidanza e allattamento (Uva ursina).",
+     "Cardiolipid 10 Green: controindicato o sconsigliato in gravidanza e allattamento.",
+     "Miraferrum Cardio e Melaflor: il volantino non dà indicazioni sulla gravidanza; valutare caso per caso."
+    ]
+   }
+  }
+ ]
+}

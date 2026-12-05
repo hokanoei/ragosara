@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sara Ragonesi, Informatore Medico Scientifico</title>
+<style>@font-face{font-family:"Nunito Sans Variable";src:url(fonts/nunito-sans.woff2) format("woff2-variations");font-weight:200 1000;font-style:normal;font-display:swap}</style>
+<style>
+/* Il sito è il biglietto da visita "aperto": la testata riprende il fronte (ritratto su azzurro, onda bianca),
+   la fascia del servizio riprende il retro (blu notte), le liste hanno i filetti sottili del biglietto. */
+:root{
+  --navy:#1B2D5D; --blue:#115EA4; --mid:#2E62B4; --sky:#CADFF4; --sky2:#ABC6E4;
+  --pale:#E9F0FA; --line:#D3DEEE; --muted:#56688A; --white:#fff;
+  --font:"Nunito Sans Variable","Avenir Next","Segoe UI",system-ui,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--navy);font:17px/1.55 var(--font);overflow-x:clip}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--mid);outline-offset:3px;border-radius:6px}
+.in{max-width:1120px;margin-inline:auto;padding-inline:max(5vw,20px)}
+h1,h2,h3{margin:0;line-height:1.1;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,40px)}
+.label{font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+
+/* ---------- testata ---------- */
+.hero{position:relative;background:linear-gradient(180deg,var(--sky),var(--sky2));overflow:hidden}
+.nav{display:flex;gap:6px 26px;justify-content:flex-end;flex-wrap:wrap;padding-block:18px;font-weight:600;font-size:16px;position:relative;z-index:2}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--navy)}
+.hero-text{max-width:540px;padding-block:clamp(30px,6vw,76px) clamp(150px,17vw,230px);position:relative;z-index:2}
+.hero h1{font-size:clamp(42px,5.6vw,68px);letter-spacing:-.01em}
+.role{font-size:clamp(20px,2.3vw,26px);margin:10px 0 0}
+.firm{font-weight:700;color:var(--blue);margin:6px 0 0}
+.lede{max-width:46ch;margin:22px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid var(--navy);background:transparent;cursor:pointer}
+.btn.full{background:var(--navy);color:var(--white)}
+.btn:hover{background:var(--blue);border-color:var(--blue);color:var(--white)}
+.btn svg{width:20px;height:20px;flex:none}
+/* il ritratto occupa tutta l'altezza della testata, cosi' il suo sfondo coincide con quello della pagina */
+.hero-art{position:absolute;top:0;bottom:0;right:max(0px,calc((100vw - 1440px)/2));width:min(60%,860px)}
+.hero-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:62% 0;
+  -webkit-mask-image:linear-gradient(90deg,transparent 8%,#000 46%);mask-image:linear-gradient(90deg,transparent 8%,#000 46%)}
+@media(min-width:1441px){.hero-art img{-webkit-mask-image:linear-gradient(90deg,transparent 8%,#000 46%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent 8%,#000 46%,#000 90%,transparent)}}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(90px,13vw,190px);display:block;z-index:1;pointer-events:none}
+@media(max-width:820px){
+  .hero-text{padding-block:14px 0;max-width:none}
+  .hero-art{position:relative;width:auto;right:auto;margin:6px calc(-1 * max(5vw,20px)) 0}
+  .hero-art img{height:auto;-webkit-mask-image:linear-gradient(180deg,transparent,#000 22%);mask-image:linear-gradient(180deg,transparent,#000 22%)}
+  .nav{justify-content:flex-start;font-size:15px;gap:4px 18px}
+}
+
+/* ---------- chi sono ---------- */
+.about{padding-block:clamp(36px,6vw,72px)}
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px 48px}
+@media(max-width:820px){.about-grid{grid-template-columns:minmax(0,1fr)}}
+.about p{margin:0 0 12px;max-width:62ch}
+.ph{border:1.5px dashed var(--sky2);border-radius:12px;padding:12px 16px;color:var(--muted);background:#F7FAFE}
+
+/* ---------- il mio servizio (retro del biglietto) ---------- */
+.service{background:linear-gradient(180deg,var(--navy),var(--blue));color:var(--white);padding-block:clamp(48px,7vw,88px)}
+.service .label{color:#BFD3F0}
+.service h2{max-width:20ch}
+.service hr{border:0;border-top:1px solid rgba(255,255,255,.35);margin:28px 0}
+.svc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 48px}
+@media(max-width:700px){.svc{grid-template-columns:minmax(0,1fr)}}
+.svc li{padding-left:34px;position:relative}
+.svc li::before{content:"";position:absolute;left:0;top:14px;width:20px;height:3px;border-radius:2px;background:#9DBBEA}
+.svc b{display:block;font-size:22px;font-weight:700}
+.svc span{color:#DCE8F8}
+
+/* ---------- linee ---------- */
+.lines{padding-block:clamp(48px,7vw,88px) 0}
+.lines ul{list-style:none;margin:18px 0 0;padding:0}
+.lines li{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:2px 24px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line)}
+.lines li:last-child{border-bottom:1px solid var(--line)}
+.lines b{font-size:clamp(22px,2.5vw,28px);font-weight:700}
+.lines span{color:var(--muted)}
+@media(max-width:700px){.lines li{grid-template-columns:minmax(0,1fr)}}
+.facts{background:var(--pale);margin-top:clamp(48px,7vw,88px);padding-block:clamp(36px,5vw,60px)}
+.facts .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 48px}
+.facts h2{font-size:clamp(24px,2.8vw,32px);max-width:18ch;position:relative;padding-top:18px}
+.facts h2::before{content:"";position:absolute;left:0;top:0;width:44px;height:4px;border-radius:2px;background:var(--mid)}
+.nums{display:flex;flex-wrap:wrap;gap:12px 44px;margin:0}
+.nums div{display:flex;align-items:baseline;gap:10px}
+.nums dt{font-size:clamp(34px,4vw,46px);font-weight:800;color:var(--mid);line-height:1}
+.nums dd{margin:0;color:var(--muted);font-size:19px}
+
+/* ---------- rete di proposta ---------- */
+.net{padding-block:clamp(48px,7vw,88px)}
+.net-intro{max-width:66ch;color:var(--muted);margin:12px 0 0}
+.gate{margin-top:26px;background:var(--pale);border-radius:18px;padding:clamp(22px,4vw,40px);display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}
+.gate p{margin:0;max-width:54ch}
+.gate b{display:block;font-size:20px}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin-top:26px;padding:3px 3px 6px}
+.tab{flex:none;min-height:46px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--white);cursor:pointer;font-weight:700}
+.tab[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--white)}
+.board{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;margin-top:14px;align-items:start}
+@media(max-width:900px){.board{grid-template-columns:minmax(0,1fr)}.board aside{display:none}}
+.areas{list-style:none;margin:0;padding:0}
+.areas>li{padding:14px 0;border-top:1px solid var(--line);transition:opacity .2s}
+.areas>li:last-child{border-bottom:1px solid var(--line)}
+.areas>li.dim{opacity:.38}
+.grp{font-size:14px;font-weight:700;color:var(--mid);margin:26px 0 8px}
+.grp:first-child{margin-top:0}
+.a-name{font-size:19px;font-weight:700;margin:0}
+.a-sub{color:var(--muted);font-size:15px;margin:0}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px 0 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--white);cursor:pointer;font-weight:600;font-size:15.5px;text-align:left}
+.pill i,.sheet-line i{width:10px;height:10px;border-radius:50%;flex:none;background:var(--c)}
+.pill:hover{border-color:var(--mid)}
+.pill.on{background:var(--navy);border-color:var(--navy);color:var(--white)}
+.pill.same{border-color:var(--navy)}
+.board aside{position:sticky;top:16px}
+.sheet{background:var(--pale);border-radius:18px;padding:22px 24px}
+.areas .sheet{margin-top:14px}
+.sheet-line{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--muted);margin:0 0 4px}
+.sheet h3{font-size:26px}
+.sheet .fmt{color:var(--muted);margin:2px 0 0}
+.sheet h4{font-size:14px;font-weight:700;color:var(--mid);margin:18px 0 4px}
+.sheet p{margin:0}
+.sheet ul{margin:0;padding-left:18px;list-style:disc}
+.sheet li{margin-bottom:3px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:var(--white);border-radius:999px;padding:2px 11px;font-size:14.5px}
+.hint{color:var(--muted)}
+.remember{margin-top:26px;border-left:4px solid var(--mid);padding:4px 0 4px 18px;max-width:80ch}
+.remember b{display:block;margin-bottom:6px}
+.remember ul{margin:0;padding-left:18px;color:#33466F}
+.src{font-size:14.5px;color:var(--muted);margin-top:22px;max-width:80ch}
+
+/* ---------- contatti ---------- */
+.contact{background:linear-gradient(180deg,var(--navy),var(--blue));color:var(--white);padding-block:clamp(48px,7vw,84px)}
+.contact .in{display:flex;flex-wrap:wrap;gap:28px 60px;align-items:center;justify-content:space-between}
+.contact h2{max-width:16ch}
+.contact ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px;font-size:clamp(20px,2.4vw,26px)}
+.contact li a{display:inline-flex;align-items:center;gap:14px;text-decoration:none;overflow-wrap:anywhere}
+.contact li a:hover{text-decoration:underline}
+.ico{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid #9DBBEA;display:grid;place-items:center}
+.ico svg{width:20px;height:20px}
+.contact .small{font-size:16px;color:#DCE8F8}
+.check{background:#FFF4DC;color:#5C3D00;padding:12px max(5vw,20px);font-size:15px}.check p{margin:2px 0}.check .bad{font-weight:700;color:#8A1F1F}
+footer{padding-block:26px 40px;font-size:14.5px;color:var(--muted)}
+footer p{margin:0 0 6px;max-width:92ch}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <nav class="nav in" aria-label="Sezioni">
+    <a href="#servizio">Il mio servizio</a><a href="#linee">Linee di prodotto</a><a href="#rete">Rete di proposta</a><a href="#contatti">Contatti</a>
+  </nav>
+  <div class="hero-grid in">
+    <div class="hero-text">
+      <h1 data-t="nome"></h1>
+      <p class="role" data-t="ruolo"></p>
+      <!-- Qui, con l'autorizzazione dell'azienda, va il logo ufficiale (file img/logo.svg fornito da Shedir Pharma). -->
+      <p class="firm" data-t="azienda"></p>
+      <p class="lede" data-t="presentazione"></p>
+      <div class="cta">
+        <a class="btn full" data-tel><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span></span></a>
+        <a class="btn" data-mail><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Scrivi un'email</a>
+      </div>
+    </div>
+    <div class="hero-art"><img src="img/sara.jpg" alt="Ritratto illustrato di Sara Ragonesi" width="1018" height="812"></div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M760,47 C1000,70 1260,105 1440,120 L1440,172 C1320,150 1130,110 900,70 C850,61 805,54 760,47Z" fill="#2E62B4" opacity=".6"/>
+    <path d="M0,60 C260,10 620,20 900,70 C1130,110 1320,150 1440,170 L1440,180 L0,180Z" fill="#fff"/>
+  </svg>
+</header>
+
+<main>
+<section class="about"><div class="in about-grid">
+  <h2>Chi sono</h2>
+  <div><p data-ph data-t="chiSono"></p><p data-ph data-t="zona"></p></div>
+</div></section>
+
+<section class="service" id="servizio"><div class="in">
+  <p class="label">Il mio servizio</p>
+  <h2 data-t="servizioTitolo"></h2>
+  <hr>
+  <ul class="svc" id="svc"></ul>
+</div></section>
+
+<section class="lines" id="linee"><div class="in">
+  <p class="label">Le mie linee di prodotto</p>
+  <ul id="lines"></ul>
+</div>
+<div class="facts"><div class="in">
+  <h2 data-t="motto"></h2>
+  <dl class="nums" id="nums"></dl>
+</div></div></section>
+
+<section class="net" id="rete"><div class="in">
+  <h2>Rete di proposta</h2>
+  <p class="net-intro">Per ogni specialista, le aree di malattia che segue e i prodotti della Linea Shedir da proporre, con posologia, componenti e avvertenze.</p>
+  <div class="gate" id="gate">
+    <p><b>Contenuti riservati a medici e farmacisti</b>Le schede riportano informazioni tecniche sui prodotti, destinate agli operatori sanitari.</p>
+    <button class="btn full" id="open">Sono un operatore sanitario: mostra la rete</button>
+  </div>
+  <div id="net" hidden>
+    <div class="tabs" id="tabs" role="group" aria-label="Specialista"></div>
+    <div class="board">
+      <ul class="areas" id="areas"></ul>
+      <aside id="side"></aside>
+    </div>
+    <div class="remember" id="remember" hidden></div>
+    <p class="src">Fonte: schede e volantini aziendali Shedir Pharma. Il colore del pallino indica la linea di prodotto.</p>
+  </div>
+</div></section>
+
+<section class="contact" id="contatti"><div class="in">
+  <div><h2>Per un appuntamento o una scheda prodotto</h2><p class="small" style="margin:12px 0 0" data-t="notaContatti"></p></div>
+  <ul>
+    <li><a data-tel><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span></span></a></li>
+    <li><a data-mail><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span></span></a></li>
+    <li class="small"><a id="vcf" download="Sara-Ragonesi.vcf" style="text-decoration:underline">Salva il contatto in rubrica</a></li>
+  </ul>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <p>Sito personale di <span data-t="nome"></span>. Non è il sito ufficiale di Shedir Pharma.</p>
+  <p>Le informazioni sui prodotti sono destinate agli operatori sanitari e riportano quanto scritto nelle schede aziendali. Gli integratori alimentari non vanno intesi come sostituti di una dieta varia ed equilibrata e di uno stile di vita sano.</p>
+</div></footer>
+
+<script>
+/* I testi del sito stanno in contenuti.json e la rete in rete.json.
+   Questa copia dei testi serve solo di riserva, se contenuti.json non si legge. */
+const PREDEFINITI = {
+  "nome": "Sara Ragonesi",
+  "ruolo": "Informatore Medico Scientifico",
+  "azienda": "Linea Shedir di Shedir Pharma",
+  "presentazione": "Porto a medici e farmacisti l'informazione scientifica sui prodotti della Linea Shedir: composizione, posologia, avvertenze e per quale paziente proporli.",
+  "telefono": "+39 391 451 9762",
+  "email": "ragonesi.sara@gmail.com",
+  "chiSono": "[Testo di Sara: due o tre righe su di sé. Da quanto lavora nell'informazione scientifica, con quali specialisti, come preferisce organizzare le visite.]",
+  "zona": "[Zona di attività: province o città seguite.]",
+  "servizioTitolo": "Informazione scientifica per medici e farmacisti",
+  "servizio": [
+    {
+      "titolo": "Aggiornamento clinico",
+      "testo": "Novità di prodotto e documentazione scientifica dell'azienda, in sintesi."
+    },
+    {
+      "titolo": "Proposta mirata",
+      "testo": "Per ogni area di malattia, il prodotto adatto e il paziente a cui proporlo."
+    },
+    {
+      "titolo": "Supporto tecnico",
+      "testo": "Composizioni, posologie, interazioni e avvertenze sempre a portata di mano."
+    },
+    {
+      "titolo": "Ordini e scontistica",
+      "testo": "Per le farmacie: ordini e condizioni commerciali."
+    }
+  ],
+  "linee": [
+    {
+      "nome": "Cardiometabolica",
+      "prodotti": "Cardiolipid, Cardiomega, Cardioplaxx, Miraferrum Cardio"
+    },
+    {
+      "nome": "Respiratoria",
+      "prodotti": "ShedirFLU 600, Immudek SH, Goladek"
+    },
+    {
+      "nome": "Gastrointestinale",
+      "prodotti": "Melaflor, Melafibre, Siliglut"
+    },
+    {
+      "nome": "Ginecologica",
+      "prodotti": "Cistexx"
+    },
+    {
+      "nome": "Pediatrica",
+      "prodotti": "Linea Joy: Immudek SH Joy, Goladek Junior, Colben, Miravit H, Neuroson"
+    }
+  ],
+  "motto": "Ricerca brevettata al servizio della salute",
+  "numeri": [
+    {
+      "numero": "80+",
+      "etichetta": "brevetti"
+    },
+    {
+      "numero": "17",
+      "etichetta": "aree terapeutiche"
+    }
+  ],
+  "notaContatti": "Per medici e farmacisti."
+};
+
+async function leggi(file) {
+  const r = await fetch(file, { cache: "no-cache" });
+  if (!r.ok) throw new Error("file non trovato (" + r.status + ")");
+  return JSON.parse(await r.text());
+}
+(async () => {
+  let C = PREDEFINITI, R = null; const esito = [];
+  try { C = Object.assign({}, PREDEFINITI, await leggi("contenuti.json")); esito.push("contenuti.json: letto correttamente."); }
+  catch (e) { esito.push("contenuti.json: ERRORE, il sito sta mostrando i testi di riserva. " + e.message); }
+  try { R = await leggi("rete.json"); esito.push("rete.json: letto correttamente."); }
+  catch (e) { esito.push("rete.json: ERRORE, la rete di proposta non viene mostrata. " + e.message); }
+  // aggiungendo ?controllo all'indirizzo compare l'esito della lettura dei due file
+  if (/[?&]controllo/.test(location.search)) {
+    const b = document.createElement("div"); b.className = "check"; b.setAttribute("role", "status");
+    esito.forEach(t => { const p = document.createElement("p"); p.textContent = t; if (t.includes("ERRORE")) p.className = "bad"; b.append(p); });
+    document.body.prepend(b);
+  }
+  avvia(C, R);
+})();
+
+function avvia(CONTENUTI, RETE) {
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+document.querySelectorAll("[data-t]").forEach(e => { const t = CONTENUTI[e.dataset.t] || ""; e.textContent = t;
+  if (e.dataset.ph !== undefined) { e.classList.toggle("ph", t.trim().startsWith("[")); e.hidden = !t.trim(); } });
+const tel = "tel:" + CONTENUTI.telefono.replace(/[^+\d]/g, "");
+document.querySelectorAll("[data-tel]").forEach(a => { a.href = tel; a.querySelector("span:last-child").textContent = CONTENUTI.telefono; });
+document.querySelectorAll("[data-mail]").forEach(a => { a.href = "mailto:" + CONTENUTI.email; const s = a.querySelector("span:last-child"); if (s && !s.classList.contains("ico")) s.textContent = CONTENUTI.email; });
+$("#svc").innerHTML = CONTENUTI.servizio.map(x => `<li><b>${esc(x.titolo)}</b><span>${esc(x.testo)}</span></li>`).join("");
+$("#lines").innerHTML = CONTENUTI.linee.map(x => `<li><b>${esc(x.nome)}</b><span>${esc(x.prodotti)}</span></li>`).join("");
+$("#nums").innerHTML = CONTENUTI.numeri.map(x => `<div><dt>${esc(x.numero)}</dt><dd>${esc(x.etichetta)}</dd></div>`).join("");
+const [cognome, ...resto] = CONTENUTI.nome.split(" ").reverse();
+$("#vcf").href = "data:text/vcard;charset=utf-8," + encodeURIComponent(
+  `BEGIN:VCARD\nVERSION:3.0\nN:${cognome};${resto.reverse().join(" ")}\nFN:${CONTENUTI.nome}\nTITLE:${CONTENUTI.ruolo}\nORG:Shedir Pharma\nTEL;TYPE=CELL:${CONTENUTI.telefono}\nEMAIL:${CONTENUTI.email}\nEND:VCARD`);
+
+// ----- rete di proposta -----
+if (!RETE || !RETE.medici || !RETE.medici.length) { $("#gate").innerHTML = "<p>La rete di proposta non è disponibile in questo momento.</p>"; return; }
+let med = RETE.medici[0], sel = null;           // sel = {p, a}: prodotto e area scelti
+const sheet = document.createElement("div"); sheet.className = "sheet"; sheet.setAttribute("aria-live", "polite");
+const narrow = matchMedia("(max-width:900px)");
+$("#open").addEventListener("click", () => { $("#gate").hidden = true; $("#net").hidden = false; draw(); $("#tabs button").focus(); });
+
+function draw() {
+  $("#tabs").innerHTML = RETE.medici.map(m => `<button class="tab" data-m="${m.id}" aria-pressed="${m === med}">${esc(m.nome)}</button>`).join("");
+  $("#areas").innerHTML = med.aree.map((a, i) => {
+    const has = sel && a.v.some(v => v.p === sel.p);
+    return (a.g ? `<li class="grp" style="border:0;padding:0">${esc(a.g)}</li>` : "") +
+      `<li data-a="${i}" class="${sel && !has ? "dim" : ""}"><p class="a-name">${esc(a.n)}</p><p class="a-sub">${esc(a.s || "")}</p>
+       <div class="pills">${a.v.map(v => { const p = RETE.prodotti[v.p];
+         const cls = sel && sel.p === v.p ? (sel.a === i ? "on" : "same") : "";
+         return `<button class="pill ${cls}" data-p="${v.p}" data-a="${i}" style="--c:${RETE.linee[p.l].c}"><i></i>${esc(p.n)}</button>`; }).join("")}</div></li>`;
+  }).join("");
+  const r = med.ricorda, box = $("#remember");
+  box.hidden = !r; if (r) box.innerHTML = `<b>${esc(r.t)}</b><ul>${r.v.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
+  drawSheet();
+}
+function drawSheet() {
+  if (!sel) { sheet.innerHTML = `<p class="hint">Tocca un prodotto per vedere posologia, componenti e avvertenze. Le aree in cui lo stesso prodotto ritorna restano in evidenza.</p>`; $("#side").append(sheet); return; }
+  const a = med.aree[sel.a], v = a.v.find(x => x.p === sel.p), p = RETE.prodotti[sel.p], l = RETE.linee[p.l];
+  sheet.innerHTML = `<p class="sheet-line" style="--c:${l.c}"><i></i>Linea ${esc(l.n)}</p><h3>${esc(p.n)}</h3><p class="fmt">${esc(p.f)}</p>` +
+    (v.perche ? `<h4>Perché in «${esc(a.n)}»</h4><p>${esc(v.perche)}</p>` : "") +
+    `<h4>Posologia</h4><p>${esc(v.come || p.pos)}</p>` +
+    `<h4>Componenti chiave</h4><div class="chips">${p.comp.map(c => `<span>${esc(c)}</span>`).join("")}</div>` +
+    (p.att.length ? `<h4>Attenzione</h4><ul>${p.att.map(w => `<li>${esc(w)}</li>`).join("")}</ul>` : "");
+  // su schermi stretti la scheda si apre sotto l'area toccata, su quelli larghi resta a fianco
+  if (narrow.matches) $(`#areas li[data-a="${sel.a}"]`).append(sheet); else $("#side").append(sheet);
+}
+$("#tabs").addEventListener("click", e => { const b = e.target.closest("[data-m]"); if (!b) return;
+  med = RETE.medici.find(m => m.id === b.dataset.m); sel = null; draw(); $(`#tabs [data-m="${med.id}"]`).focus(); });
+$("#areas").addEventListener("click", e => { const b = e.target.closest(".pill"); if (!b) return;
+  const same = sel && sel.p === b.dataset.p && sel.a === +b.dataset.a;
+  sel = same ? null : { p: b.dataset.p, a: +b.dataset.a }; draw();
+  const again = $(`#areas .pill[data-p="${b.dataset.p}"][data-a="${b.dataset.a}"]`); if (again) again.focus({ preventScroll: true }); });
+narrow.addEventListener("change", drawSheet);
+}
+</script>
+</body>
+</html>
